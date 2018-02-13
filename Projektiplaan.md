@@ -4,6 +4,7 @@
 - IntelliJ IDEA Community Edition
 - PostgreSQL Server (https://www.postgresql.org/download/)
 - pgAdmin (https://www.pgadmin.org/download/)
+- Git (https://git-scm.com/downloads)
 
 ## Project components
 
