@@ -35,7 +35,7 @@
 * Kuva kõik treeningud
 * Treeningute kuvamine kasutajale optimaalse vaatena
 
-Tähtaeg: 6. nädala kaitsmine
+**Suur tähtaeg: 6. nädala kaitsmine**
 
 Projekti praegune seis:
 Keskkond üles seatud, andmebaas olemas, sisselogimine ja avaleht töötavad algses staadiumis
