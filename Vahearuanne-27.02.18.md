@@ -8,7 +8,7 @@
 ## User Stories
 
 **Uus kasutaja saab registreerida ja sisse logida; pärast sisse logimist saab ligi lehekülje funktsionaalsusele**
-- Vastutajad: Mikhail, Rain, Silver
+- Vastutajad: **Mikhail, Rain, Silver**
 - Mahuhinnang: 4h
 * Kasutaja registreerimise vorm
 * Kasutaja andmete andmebaasi salvestamine
@@ -17,20 +17,20 @@
 * Avaleht (lisa harjutus, logi treening, vaata päevikut)
 
 **Sisselogitud kasutaja saab vaadata ja lisada harjutusi**
-- Vastutajad: Silver, Rain
+- Vastutajad: **Silver, Rain**
 - Mahuhinnang: 3h
 * Harjutuse lisamise vorm
 * Harjutuse andmebaasi salvestamine
 * Kuva kõik harjutused vorm
 
 **Sisselogitud kasutaja saab enda treeningut logida**
-- Vastutaja: Mikhail
+- Vastutaja: **Mikhail**
 - Mahuhinnang: 3h
 * Logi treening vorm
 * Treeningu kasutaja andmetega andmebaasi salvestamine
 
 **Vaata päevikut**
-- Vastutajad: Rain, Silver, Mikhail
+- Vastutajad: **Rain, Silver, Mikhail**
 - Mahuhinnang: 2h
 * Kuva kõik treeningud
 * Treeningute kuvamine kasutajale optimaalse vaatena
