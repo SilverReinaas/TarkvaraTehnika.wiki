@@ -58,10 +58,12 @@ Töö jaguneb kolme iteratsiooni. Töö jaotatakse esialgselt liikmete vahel är
 
 - Loo mõõdik
 - Logi mõõtmine
-- Profiil (photo, nimi jne)
 - Analüütika
+- Mobiilisõbralikkus
+- Interface
 
 ## 3. Iteratsioon (N16)
 
 - Social media
 - Analüütika
+- Profiil (photo, nimi jne)
