@@ -1,2 +1,2 @@
 ## Põhiobjektid
-![pohiobjektid](https://imgur.com/IPYUwAF)
+![pohiobjektid](https://i.imgur.com/IPYUwAF.png)
