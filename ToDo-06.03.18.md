@@ -8,9 +8,9 @@
 - Add exercise viia Dashboardile
 
 3. ### Exercise - Muscle (?)
-- valida mis lihasgruppe treenib
-- muscle Class, Table, relation with exercise
-- Exercise 1-* Muscle
+- et saaks valida mis lihasgruppe treenib
+- teha muscle Class, Table
+- teha ExerciseMuscle tabel, (exercise 1-* exercise_muscle *-1 muscle)
 
 4. ### Analytics (Miša)
 - analytics vaade (html,js) on juba olemas
