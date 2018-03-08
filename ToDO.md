@@ -12,6 +12,7 @@
 - Luua ExerciseMuscle tabel
 - Exercise 1-* ExerciseMuscle *-1 Muscle
 - AddExercise korral lasta kasutajal valida Muscle tabeli põhjal 1 kuni mitu Musclet, millega see exercise seotud on ja kirjutada seosed ExerciseMuscle tabelisse
+
 Muscles:
 - traps
 - shoulders
