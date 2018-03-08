@@ -12,6 +12,22 @@
 - Luua ExerciseMuscle tabel
 - Exercise 1-* ExerciseMuscle *-1 Muscle
 - AddExercise korral lasta kasutajal valida Muscle tabeli põhjal 1 kuni mitu Musclet, millega see exercise seotud on ja kirjutada seosed ExerciseMuscle tabelisse
+Muscles:
+- traps
+- shoulders
+- triceps
+- biceps
+- forearms
+- chest
+- abs
+- obliques
+- lats
+- lower back
+- glutes
+- hams
+- quads
+- calves
+![muscles](https://i.pinimg.com/originals/07/33/c2/0733c2fc5539b99fcafc064ac0c7ae51.jpg)
 
 ### Analytics (Miša)
 - Skitseerida analytics vaade
