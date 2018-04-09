@@ -18,7 +18,7 @@
 - millised graafikud? kas kasutaja peab saama ise sisendid valida?
   - iga exercise - ülevaatlikud graafikud iga mõõdiku kohta
   - regulaarsuse graafik - harjutuste tegemised on pandud ajatelge - kohe näha, kas tehakse regulaarselt või mitte
-  - kus on weight/duration - projektsioon edasi (kuigi kui pole piisavalt andmeid, siis projektsiooni ei näita)
+  - kus on weight/duration - progress (kolmandas iteratsioonis teeme projektsioon edasi (kuigi kui pole piisavalt andmeid, siis projektsiooni ei näita))
   - soovitused - kui viimase set-i rep-ide arv on sama mitu korda järjest, siis soovitada suurendada, kui set-ide arv tihti erinev - soovitada teha sama arv, sest nii on effektiivsem
 
 _Muscle kaupa ? mitu "set"-i sellele musclele olen teinud? (y-teljel muscle, x-teljel count(sets) ?_
