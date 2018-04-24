@@ -17,6 +17,6 @@ Parametriseeritud URLide loetelu:
 - GET: /getExerciseStatistics, params: userId, exerciseId
 - GET: /findAllBySetId, params: id
 
-== Turvariskide hindamine
+## Turvariskide hindamine
 
 `2018-04-24 14:43:56.624  WARN 27012 --- [nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Failed to bind request element: org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; nested exception is java.lang.NumberFormatException: For input string: ";"`
