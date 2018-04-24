@@ -23,3 +23,6 @@ Parametriseeritud URLide loetelu:
 Välistatud, kuna meil on kasutusel Spring JPA ja Object-Relational Mapping - mis tähendab, et me ei pea kirjutama ise SQL lauseid, vaid defineerime objekte ja turvalisi SQL-e koostatakse Springi poolt taustal.
   
 `2018-04-24 14:43:56.624  WARN 27012 --- [nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Failed to bind request element: org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; nested exception is java.lang.NumberFormatException: For input string: ";"`
+
+### Kasutaja impersoneerimine
+On küll võimalik, kuna esimeste rakenduste prototüübi tegemisel me pole keskendanud mittefunktsionaalsetele komponentidele nagu korralik autentimine ja sessiooni hoidmine back-endi pool. Lahendus oleks kasutada unikaalne juhuslik hash/sessiooni ID, et kasutajat autentida.
