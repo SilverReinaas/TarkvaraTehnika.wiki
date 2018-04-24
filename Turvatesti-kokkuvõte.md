@@ -1,4 +1,4 @@
-Parametriseeritud URLide loetelu:
+Rakenduse URLide loetelu:
 
 - POST: /auth/login, params: LoginData object
 - POST: /addExercise, params: Exercise object
