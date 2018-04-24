@@ -22,7 +22,12 @@ Parametriseeritud URLide loetelu:
 ### SQL injektsioon
 Välistatud, kuna meil on kasutusel Spring JPA ja Object-Relational Mapping - mis tähendab, et me ei pea kirjutama ise SQL lauseid, vaid defineerime objekte ja turvalisi SQL-e koostatakse Springi poolt taustal.
   
+Üks näide: kui proovida panna mittenumbriline väärtus eesmärgiga
+
 `2018-04-24 14:43:56.624  WARN 27012 --- [nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Failed to bind request element: org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; nested exception is java.lang.NumberFormatException: For input string: ";"`
 
 ### Kasutaja impersoneerimine
 On küll võimalik, kuna esimeste rakenduste prototüübi tegemisel me pole keskendanud mittefunktsionaalsetele komponentidele nagu korralik autentimine ja sessiooni hoidmine back-endi pool. Lahendus oleks kasutada unikaalne juhuslik hash/sessiooni ID, et kasutajat autentida.
+
+### DDoS rünnak
+Keerulisemaid lehte (nt. /exercise-details) laetakse >1 sekundiga. Mingit resursside (piltide jne) cache-imist ei ole. Seega veebileht on lihtsasti rünnatav.
