@@ -1,1 +1,0 @@
-![](https://github.com/SilverReinaas/TarkvaraTehnika/blob/master/img/use-cases.png)
